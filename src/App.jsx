@@ -27,8 +27,8 @@ const App = () => {
   }
   return (
     <>
-      <h1 className='bg-blue-950 px-6 py-3 text-white text-2xl'>Product</h1>
-      <div className='flex justify-center flex-wrap gap-5 bg-gray-300 p-5 font-sans'>
+      <h1 className='bg-white px-5 py-4 text-black text-3xl font-semibold'>PRODUCT</h1>
+      <div className='flex justify-center flex-wrap gap-10    font-sans py-10'>
         {
           productdata.map((val) => {
             return <ProductCard del={del} data={val} id={val.id} />;
